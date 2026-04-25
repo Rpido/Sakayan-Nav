@@ -1,0 +1,6 @@
+{
+  "name": "Sakayan Navigator",
+  "description": "Informal transit router for the Philippines powered by AI. Navigates jeepneys, tricycles, and landmarks using natural Taglish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
