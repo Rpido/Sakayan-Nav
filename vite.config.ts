@@ -8,7 +8,6 @@ export default defineConfig(({mode}) => {
   const rootEnv = loadEnv(mode, path.resolve(__dirname, '..'), '');
   const apiKey = env.GEMINI_API_KEY || rootEnv.GEMINI_API_KEY;
   return {
-    base: './',
     plugins: [react(), tailwindcss()],
     define: {
       'process.env.GEMINI_API_KEY': JSON.stringify(apiKey),
